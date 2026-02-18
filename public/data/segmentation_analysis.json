@@ -1,50 +1,25 @@
 {
   "Global": {
-    "By Product / Device Type": {
-      "Drug-Device Combination Products": {
-        "Inhalers & nebulizers": {},
-        "Insulin pumps & auto-injectors": {},
-        "Pre-filled syringes & pen injectors": {},
-        "Sterile injectables": {},
-        "Topical/Transdermal patches": {},
-        "Others (Microelectronic delivery devices & Others)": {}
-      },
-      "Medical Devices": {
-        "Surgical instruments": {},
-        "Orthopedic implants & prosthetics": {},
-        "Dental devices": {},
-        "Others (Cardiovascular devices)": {}
-      },
-      "Diagnostics & Laboratory": {
-        "Devices/Equipment": {
-          "Imaging devices (MRI, CT components, ultrasound systems)": {},
-          "In-vitro diagnostic (IVD) kits": {},
-          "Point-of-care diagnostic devices": {},
-          "Molecular diagnostics devices (PCR, NGS systems)": {},
-          "Others (Point-of-care devices & Others)": {}
-        },
-        "Others (Monitoring & Digital Health Devices)": {}
-      }
+    "By Grade": {
+      "Technical / Industrial Grade": {},
+      "Pharmaceutical / ACS Grade": {},
+      "Analytical Grade": {}
     },
-    "By Service Type": {
-      "Design & Development & Engineering Services": {},
-      "Contract manufacturing": {},
-      "Supply Chain Management": {},
-      "Quality & Regulations": {},
-      "Digital & Data Services": {},
-      "Other Value-Added Services": {}
+    "By Product Type": {
+      "3-methylpyridine (Beta Picoline)": {},
+      "2-methylpyridine (Alpha Picoline)": {},
+      "4-methylpyridine (Gamma Picoline)": {}
     },
-    "By Device Class": {
-      "Class I": {},
-      "Class II": {},
-      "Class III": {},
-      "Others": {}
+    "By End-Use Industry": {
+      "Agrochemicals": {},
+      "Pharmaceuticals": {},
+      "Food & Beverage": {},
+      "Chemical Synthesis": {},
+      "Others (Dyes, etc.)": {}
     },
-    "By Client / End-User": {
-      "Pharmaceutical companies": {},
-      "Biopharmaceutical & Biotech companies": {},
-      "Medical Device Companies": {},
-      "Others (Academic/Research Institutions)": {}
+    "By Distribution Channel": {
+      "Direct Sales": {},
+      "Indirect Sales (Via Distributors)": {}
     },
     "By Region": {
       "North America": {
